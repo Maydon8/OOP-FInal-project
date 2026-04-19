@@ -16,9 +16,9 @@ public class SaveToJson {
         }
     }
 
-    public static void saveToJsonBookings(String fileName, List<Booking> hotelBookings){
+    public static void saveToJsonBookings(List<Booking> hotelBookings){
         try{
-            objectMapper.writeValue(new File("bookings"), hotelBookings);
+            objectMapper.writeValue(new File("bookings.json"), hotelBookings);
         }catch (Exception e){
             System.out.println("Error: "+e.getMessage());
         }

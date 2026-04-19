@@ -21,7 +21,21 @@ public class Hotel {
         System.out.println("Room added successfully");
     }
     public void deleteRoom(int number){
+        boolean roomExist=false;
+        for (Room r:hotelRooms){
+            if (r.getNumber()==number){
+                roomExist = true;
+                break;
+            }
+        }
+
+        if (!roomExist){
+            System.out.println("There's no room with such number");
+            return;
+        }
         hotelRooms.removeIf(room->room.getNumber()==number);
+        SaveToJson.saveToJsonRooms(hotelRooms);
+        System.out.println("Room deleted");
     }
 
     public void readRoom(){
@@ -29,7 +43,7 @@ public class Hotel {
             System.out.println("Room number: "+r.getNumber()+"\n"+
                     "Size: "+ r.getRoomSize()+"\n"+
                     "Price: "+r.getPrice()+"\n"+
-                    "Booking: "+ (r.getAvailable()?"Available":"Not Available "));
+                    "Booking: "+ (r.getAvailable()?"Available\n":"Not Available\n"));
         }
     }
 
@@ -45,6 +59,16 @@ public class Hotel {
             }else{
                 System.out.println("There is no such room");
             }
+        }
+        SaveToJson.saveToJsonBookings(hotelBookings);
+    }
+
+    public  void readBookings(){
+        for (Booking b : hotelBookings){
+            System.out.println("Room number: "+b.getRoom().getNumber()+"\n"+
+                    "Size: "+ b.getRoom().getRoomSize()+"\n"+
+                    "Price: "+b.getRoom().getPrice()+"\n"+
+                    "Customer: "+b.getCustomer().getName()+"\n");
         }
     }
 

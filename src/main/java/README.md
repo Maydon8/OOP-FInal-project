@@ -1,17 +1,19 @@
 Author: Ashimov Mansur \
 Theme: Hotel Booking Manager
 Commands for Admin:\
-    1. Add Room\
-    2. Delete Room\
-    3. Show rooms\  
-    4. Add booking\
-    5. Cancel booking\
-    6. Exit\
+    
+    1. Add Room
+    2. Delete Room
+    3. Show rooms
+    4. Add booking
+    5. Cancel booking
+    6. Exit
 Commands for clients:\
-    1. Show rooms\  
-    2. Add booking\
-    3. Cancel booking\
-    4. Exit\
+    
+    1. Show rooms
+    2. Add booking
+    3. Cancel booking
+    4. Exit
 
 ###    Data Structures Used
 

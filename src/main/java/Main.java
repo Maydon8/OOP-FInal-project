@@ -27,8 +27,9 @@ public class Main {
                     2. Show the rooms
                     3. Delete room
                     4. Book room
-                    5. Cancel Booking
-                    6. Exit
+                    5. Show bookings
+                    6. Cancel Booking
+                    7. Exit
                     """);
             } else {
                 System.out.println("""
@@ -81,7 +82,6 @@ public class Main {
                     System.out.println("Room number: ");
                     int numberForDelete = scan.nextInt();
                     hotel.deleteRoom(numberForDelete);
-                    System.out.println("Room deleted");
                     break;
 
                 case 4:
@@ -119,14 +119,15 @@ public class Main {
                     hotel.updateBook(numberForBooking,
                             new Customer(name, email, phone));
                     break;
-
                 case 5:
+                    hotel.readBookings();
+                case 6:
                     System.out.println("Room number for canceling booking: ");
                     int numberForCancelling = scan.nextInt();
                     hotel.cancelBook(numberForCancelling);
                     break;
 
-                case 6:
+                case 7:
                     System.out.println("Goodbye");
                     System.exit(0);
             }
