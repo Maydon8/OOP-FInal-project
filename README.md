@@ -17,7 +17,7 @@ Commands for clients:\
 
 ###    Data Structures Used
 
-        1. ArrayList
+1. ArrayList
 
 * Used to store rooms and bookings:
 
@@ -26,14 +26,14 @@ List<Room> rooms = new ArrayList<>();
 List<Booking> bookings = new ArrayList<>();
 ```
 
-        2.Enum
+2.Enum
 
 ```java
 RoomSize { SMALL, MEDIUM, LARGE; }
 Role { ADMIN, USER; }
 ```
 
-        3.Classes (OOP Structure)
+3.Classes (OOP Structure)
 
 * Room (abstract parent class)
 * VipRoom / CommonRoom (child classes)
@@ -49,7 +49,7 @@ Used to find rooms and bookings:
 Time Complexity: O(n)
 
 
-    2.Input Validation Algorithm
+   2.Input Validation Algorithm
 
 Checks correctness of user input:
 

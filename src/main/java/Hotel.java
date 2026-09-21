@@ -78,6 +78,7 @@ public class Hotel {
                 b.getRoom().setAvailable(true);
                 hotelBookings.remove(b);
                 System.out.println("Booking deleted");
+                SaveToJson.saveToJsonBookings(hotelBookings);
                 return;
             }
             System.out.println("Wrong booking number");
